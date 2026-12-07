@@ -1,6 +1,6 @@
 # Operations Brief
 
-**Live app:** [service-usage-dashboard.vercel.app](https://service-usage-dashboard.vercel.app)
+**Live app:** [service-usage-dashboard99.vercel.app](https://service-usage-dashboard99.vercel.app)
 
 Operations Brief is a triage dashboard built for an operations lead with 30 days of service telemetry and 10 minutes to decide what needs attention first.
 
